@@ -1,0 +1,19 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+nc: 7
+names:
+- Cow_Feeding
+- Cow_drinking_water
+- Cow_lying
+- Cow_standing
+- Healthy_udder
+- Lumpy_infected_cow
+- Mastitis_infected_udder
+roboflow:
+  workspace: kirubel-yemane
+  project: cow-and-mastitis-detection
+  version: 18
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/kirubel-yemane/cow-and-mastitis-detection/dataset/18
+path: /content/dataset/mydataset
